@@ -7,7 +7,6 @@ I am a junior game developer familiar with Unity and Roblox Studio. I have built
 **Current focus:** Gameplay design, 2D/3D prototyping, level design, and building experiences in Unity and Roblox Studio.
 
 **Contact:** [LinkedIn](#) · [Email](mailto:kevinatha.nabalga.2002@gmail.com)  
-*Replace the LinkedIn placeholder and email address with your own contact details.*
 
 ---
 
